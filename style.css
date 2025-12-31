@@ -1,0 +1,107 @@
+/* General page settings */
+body {
+  margin: 0;
+  background: white;
+  font-family: Arial, sans-serif;
+  line-height: 1.6;
+}
+
+/* Cover Page */
+.cover-page {
+  width: 100%;
+  padding: 40px 10%;
+  text-align: center;
+  background: white;
+  font-family: "Times New Roman", serif;
+  box-sizing: border-box;
+}
+
+.main-logo {
+  width: 80%;
+  max-width: 900px;
+  margin-bottom: 30px;
+}
+
+/* Headings */
+h1, h2, h3 {
+  margin: 10px 0;
+  text-align: center;
+  color: #2c3e50;
+}
+
+.title {
+  font-size: 28px;
+  margin: 20px auto;
+  max-width: 800px;
+  text-align: center;
+}
+
+/* Table */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 20px auto;
+}
+
+table, th, td {
+  border: 1px solid black;
+}
+
+th, td {
+  padding: 10px;
+  text-align: center;
+}
+
+/* Media section */
+.media-row {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+  margin-bottom: 20px;
+}
+
+.media-row div {
+  flex: 1;
+  text-align: center;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+  border: 1px solid #ccc;
+}
+
+/* Buttons */
+button {
+  padding: 10px 15px;
+  background-color: #3498db;
+  color: white;
+  border: none;
+  cursor: pointer;
+  margin-top: 10px;
+  border-radius: 5px;
+}
+
+button:hover {
+  background-color: #2980b9;
+}
+
+/* Toggle Analysis Button */
+#toggleAnalysis {
+  background-color: #4CAF50;
+  font-size: 16px;
+}
+
+#toggleAnalysis:hover {
+  background-color: #45a049;
+}
+
+/* Analysis box */
+#analysisContent {
+  margin-top: 10px;
+  padding: 15px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  background-color: #f9f9f9;
+}
+

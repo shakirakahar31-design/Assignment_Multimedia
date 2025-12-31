@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Digital Media Comparison Lab</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="cover-page">
+
+        <img src="Media/images/iium_logo.png" class="main-logo">
+      
+        <h1>KULLIYYAH OF ENGINEERING</h1>
+        <h2>DEPARTMENT OF ELECTRICAL AND ELECTRONICS</h2>
+
+        <h3>MULTIMEDIA ASSIGNMENT:</h3>
+        <h2 class="title">DIGITAL MEDIA COMPARISON LAB</h2>
+
+        <p><strong>SEM I 2025/2026</strong></p>
+        <p>Section No.: 1</p>
+        <p><strong>Lecturer’s Name:</strong> Assoc. Prof. Dr. Malik Arman Bin Morshidi</p>
+
+        <h3>Group Members</h3>
+
+        <table>
+            <tr>
+                <th>No.</th>
+                <th>Name</th>
+                <th>Matric No.</th>
+            </tr>
+            <tr>
+                <td>1</td>
+                <td>Shakira Binti Shazrul Kahar</td>
+                <td>2211240</td>
+            </tr>
+            <tr>
+                <td>2</td>
+                <td>Nursyazleen Syazrina Binti Mohammad Jasni</td>
+                <td>2219252</td>
+            </tr>
+        </table>
+
+    </div>
+
+    <hr>
+
+
+    <!-- IMAGE COMPARISON -->
+    <section>
+        <h2>Image Format Comparison</h2>
+        <div class="media-row">
+            <div>
+                <h3>Original (PNG)</h3>
+                <img src="Media/images/iium.png" alt="IIUM Image PNG">
+            </div>
+            <div>
+                <h3>Compressed (JPG)</h3>
+                <img src="Media/images/iium.jpg" alxt="IIUM Image JPG">
+            </div>
+        </div>
+        <table>
+            <tr>
+                <th>File</th><th>Format</th><th>Size</th><th>Observations</th>
+            </tr>
+            <tr>
+                <td>iium.png</td><td>PNG</td><td>181 KB</td><td>Lossless, sharp</td>
+            </tr>
+            <tr>
+                <td>iium.jpg</td><td>JPG</td><td>162 KB</td><td>Lossy, slight artifacts</td>
+            </tr>
+        </table>
+    </section>
+
+    <!-- AUDIO COMPARISON -->
+    <section>
+        <h2>Audio Format Comparison</h2>
+        <div class="media-row">
+            <div>
+                <h3>Original (OGG)</h3>
+                <audio controls>
+                    <source src="Media/audio/iium_original.ogg" type="audio/ogg">
+                </audio>
+            </div>
+            <div>
+                <h3>Compressed (MP3)</h3>
+                <audio controls>
+                    <source src="Media/audio/iium_compressed.mp3" type="audio/mpeg">
+                </audio>
+            </div>
+        </div>
+        <table>
+            <tr>
+                <th>File</th><th>Format</th><th>Bitrate</th><th>File Size</th><th>Observations</th>
+            </tr>
+            <tr>
+                <td>iium_original.ogg</td><td>OGG</td><td>128 kbps</td><td>150 KB</td><td>High quality</td>
+            </tr>
+            <tr>
+                <td>iium_compressed.mp3</td><td>MP3</td><td>64 kbps</td><td>291 KB</td><td>Lower quality</td>
+            </tr>
+        </table>
+    </section>
+
+    <!-- VIDEO COMPARISON -->
+    <section>
+        <h2>Video Format Comparison</h2>
+        <div class="media-row">
+            <div>
+                <h3>Original Video (MP4)</h3>
+                <video width="480" controls>
+                    <source src="Media/video/iium_original.mp4" type="video/mp4">
+                    Your browser does not support the video tag.
+                </video>
+            </div>
+        </div>
+        <table>
+            <tr>
+                <th>File</th><th>Format</th><th>Resolution</th><th>File Size</th><th>Observations</th>
+            </tr>
+            <tr>
+                <td>iium_original.mp4</td>
+                <td>MP4</td>
+                <td>1920x1080</td>
+                <td>4.98 MB</td>
+                <td>Original high-quality video embedded in webpage</td>
+            </tr>
+            <tr>
+                <td>iium_comparison.avi</td>
+                <td>AVI</td>
+                <td>1920x1080</td>
+                <td>3.44 MB</td>
+                <td>Converted from MP4, included for format comparison; usually larger file</td>
+            </tr>
+        </table>
+
+        <button onclick="toggleVideoDetails()">Show/Hide Video Observations</button>
+        <div id="videoDetails" style="display:none;">
+            <p>AVI is not embedded in the browser because it is not widely supported. MP4 is embedded for playback. File size comparison shows compression efficiency.</p>
+        </div>
+    </section>
+
+    <!-- Toggle Button -->
+    <button id="toggleAnalysis">Show Analysis</button>
+
+    <!-- Analysis Content -->
+    <div id="analysisContent" style="display: none;">
+
+    <!-- Short Written Analysis -->
+    <section id="analysis">
+        <h2>Short Written Analysis</h2>
+        <p>
+        In our recent laboratory session, we explored how various encoding standards impact both the quality and storage of digital media. Using IIUM-themed images, audio, and video, we compared original and compressed versions to understand the effects of compression on file size, quality, and technical performance. The purpose of this lab was to examine the trade-offs between storage efficiency and multimedia fidelity and to determine how different formats affect usability and compatibility.
+        </p>
+    </section>
+
+    <!-- Observations -->
+    <section id="observations">
+        <h2>Observations</h2>
+
+        <h3>Images</h3>
+        <p>
+            Comparing PNG and JPG, the PNG format (181 KB) acted as a perfect digital original, maintaining sharp lines and clear details through lossless compression. The JPG version (162 KB) was smaller, but compression introduced slight artifacts around edges and in detailed areas, illustrating the common trade-off in lossy image formats.
+        </p>
+
+        <h3>Audio</h3>
+        <p>
+            Our audio tests showed that higher bitrate does not always mean a larger file. The 64 kbps MP3 file occupied 291 KB and had lower sound quality, while the 128 kbps OGG file only used 150 KB and produced clearer audio. This indicates that the OGG codec is more efficient at compressing high-quality audio into a smaller file size.
+        </p>
+
+        <h3>Video</h3>
+        <p>
+            For video, the AVI format was smaller at 3.44 MB but was not compatible with most modern browsers, making it impractical for web use. The MP4 file (4.98 MB) offered a balance of high-quality visuals and universal compatibility, making it the preferred format for web embedding.
+        </p>
+    </section>
+
+    <!-- Conclusions about Compression Trade-offs -->
+    <section id="conclusions">
+        <h2>Conclusions about Compression Trade-offs</h2>
+        <p>
+            There is no single best format for all multimedia applications. Each choice requires balancing quality, file size, and accessibility. Lossy formats such as JPG and MP3 reduce file size at the cost of minor quality loss, making them ideal for web delivery. Lossless formats like PNG are necessary for professional editing or archival purposes where full fidelity is critical. 
+        </p>
+        <p>
+            Our results also show that newer technologies, such as the OGG codec, can outperform older standards by providing higher quality with smaller file sizes. Additionally, technical efficiency alone is insufficient; compatibility is crucial. A file that is highly compressed but cannot be opened reliably is of limited value. Successful multimedia design requires selecting formats that maintain usability while optimizing quality and storage.
+        </p>
+    </section>
+
+    <footer>
+        <p>© IIUM Multimedia Lab Assignment</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
